@@ -20,3 +20,14 @@ Gem-Studded Cleaver
 A bejeweled knife
 Active: Chop a 6, turning it into two 3s
 
+Dynasty Cannon
+A dragon-headed naval cannon
+Active: [Spend] a 1 to fire a straight line from the bottom center of the screen to your cursor, destroying the first Opposition die it hits.
+Rolls:
+3 - Misfire, causing damage to the ship hull
+
+## Unused Curses
+
+Snake Eyes - poison crew
+5 - Summon flock of dark birds, which prevent relic use on the next phase (they mob your cursor and caw when you try and select a relic)
+
