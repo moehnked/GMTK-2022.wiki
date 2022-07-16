@@ -25,3 +25,8 @@ Shipwreck
 ## Challenge Events
 
 ## Calamity Events
+
+Dread On Open Water - The blue of the sky becomes the blue of the sea. The crew are convinced that they'll never see land again. They're convinced that land was nothing more than a dream.
+
+Siren Song
+
