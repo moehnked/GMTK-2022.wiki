@@ -23,6 +23,10 @@ Shipwreck
 ## Positive Events
 
 ## Challenge Events
+Bubbling Magma Vents
+Volcanic Island
+Walking Island
+Lost Diver from Below - Special crew member if they can be rescued from their strange, sinking bronze contraption
 
 ## Calamity Events
 
