@@ -49,3 +49,4 @@ Rolls:
 Snake Eyes - poison crew
 5 - Summon flock of dark birds, which prevent relic use on the next phase (they mob your cursor and caw when you try and select a relic)
 
+Reroll all dice once per navigation BUT remove one non-Calamity option
