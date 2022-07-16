@@ -26,11 +26,13 @@ Rolls:
 
 1 - Next Round: All odd rolls are increased by 1 (become even)
 
+
 Gem-Studded Cleaver
 
 A bejeweled knife
 
 Active: Chop a 6, turning it into two 3s
+
 
 Dynasty Cannon
 
