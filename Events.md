@@ -35,6 +35,8 @@ Lost Diver from Below - Special crew member if they can be rescued from their st
 Wounded Albatross
 Beached Serpent
 
+The Floating Diner - Roll to determine the meal, regain supplies or be served your own crew
+
 ## Calamity Events
 
 Dread On Open Water - The blue of the sky becomes the blue of the sea. The crew are convinced that they'll never see land again. They're convinced that land was nothing more than a dream.
