@@ -14,6 +14,9 @@ Relic Rolls: Number and effect on relic rolls
 
 # Relic Ideas
 
+Dragon Egg -- Eats supplies or dice, eventually hatches into a powerful Dragon Die that does stuff.
+
+
 Thousandfold Mirror
 
 A standing mirror containing a rainbow
